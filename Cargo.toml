@@ -1,0 +1,12 @@
+[package]
+name = "pdf_merger"
+version = "0.1.0"
+authors = ["Petr Vala <peacemaker@email.cz>"]
+edition = "2021"
+description = "A simple pdf merger script generated from a python implementation."
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+lopdf = "0.32"
+anyhow = "1.0"
+walkdir = "2.4"
